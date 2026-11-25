@@ -12,7 +12,7 @@
 5. Identical blobs are **candidates** for consolidation, not automatic deletions. Different filenames may still carry milestone/provenance meaning.
 6. Fix stale links, version numbers, test counts and source-of-truth references when discovered.
 7. Generated/private recovery material does not belong in the public repo unless it is deliberately sanitized into engineering documentation.
-8. Repository cleanup must preserve the separation between source/CI evidence, target off-screen evidence and physical acceptance.
+8. Repository cleanup must preserve four independent acceptance gates: source/CI, target Pi off-screen, physical TFT/touch/QR and presentation ownership, and long-duration acceptance. See [TESTING.md](TESTING.md); evidence for one gate does not establish another.
 
 ## Completed cleanup — 2026-09-23
 
