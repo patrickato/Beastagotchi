@@ -121,7 +121,7 @@ bash -n install.sh install_ui.sh install_bridge.sh remove_bridge.sh uninstall.sh
 
 Latest verified integration source gate: **785 automated tests passing + Python compile + shell syntax** (2026-10-04, `integration/v0.19` at `3e34794b`; not rerun as part of documentation hygiene). Documentation-only preservation commits do not by themselves constitute a new physical or target-runtime validation.
 
-See [`docs/TESTING.md`](docs/TESTING.md) for the difference between source validation, off-screen Pi validation and physical hardware gates.
+See [`docs/TESTING.md`](docs/TESTING.md) for the difference between source/CI validation, target Pi off-screen validation, physical interaction and presentation ownership, and long-duration acceptance.
 
 ## Installing on a Pi
 
